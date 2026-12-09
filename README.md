@@ -12,7 +12,7 @@
 
 ## 🚀 About Me
 
-- 🔭 **Currently working on:** My final project — **[Dental Clinic AI Assistance](https://github.com/Sudarshanhingalje/dental-clinic-saas)**, an AI-powered clinic management system.
+- 🔭 **Currently working on:** My final project — **[Gram Panchayat Nej-Shivpuri Portal](https://github.com/Sudarshanhingalje/gp-nej-portal)**, a modern, multilingual digital platform designed to digitize village information, public services, announcements, and citizen engagement.
 - 🌱 **Exploring:** `.NET`, Kubernetes, Advanced DevOps, and Cloud Architecture.
 - 💬 **Ask me anything about:** **React**, **Java**, **Spring Boot**, **Next.js**, **Node.js**, **.NET**.
 - 🎯 **Passionate about:** Clean UI/UX, scalable systems, and solving real-world problems with technology.

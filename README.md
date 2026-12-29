@@ -18,7 +18,7 @@
 - 🎯 **Passionate about:** Clean UI/UX, scalable systems, and solving real-world problems with technology.
 - 📍 **Location:** Pune, Maharashtra, India.
 - ⚡ **Fun fact:** I prefer **tabs over spaces** 😄.
-- 📧 **Email:** 1@gmail.com
+- 📧 **Email:** sudarshanhingalje1@gmail.com
 
 ---
 
